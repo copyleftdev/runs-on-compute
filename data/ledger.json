@@ -1,0 +1,1120 @@
+{
+ "generated": "2026-07-20",
+ "count": 64,
+ "categories": [
+  {
+   "name": "Inference engines & gateways",
+   "blurb": "Serve or route model calls — the maintainers here pay for GPUs or upstream API credit directly.",
+   "entries": [
+    {
+     "repo": "Josh-XT/AGiXT",
+     "url": "https://github.com/Josh-XT/AGiXT",
+     "owner": "Josh-XT",
+     "solo": true,
+     "stars": 3205,
+     "lang": "Python",
+     "desc": "AGiXT is a dynamic AI Agent Automation Platform that seamlessly orchestrates instruction management and complex task execution across diverse AI providers. Combining adaptive memory, smart features, and a versatile plugin system, AGiXT delivers efficient and comprehensive AI solutions.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/Josh-XT"
+      },
+      {
+       "platform": "ko_fi",
+       "url": "https://ko-fi.com/joshxt"
+      }
+     ],
+     "site": "https://DevXT.com",
+     "x": "JoshXT"
+    },
+    {
+     "repo": "Michael-A-Kuykendall/shimmy",
+     "url": "https://github.com/Michael-A-Kuykendall/shimmy",
+     "owner": "Michael-A-Kuykendall",
+     "solo": true,
+     "stars": 5673,
+     "lang": "Rust",
+     "desc": "⚡ Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/Michael-A-Kuykendall"
+      },
+      {
+       "platform": "ko_fi",
+       "url": "https://ko-fi.com/mikekuykendall"
+      },
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/shimmy"
+      },
+      {
+       "platform": "buy_me_a_coffee",
+       "url": "https://buymeacoffee.com/michaelakuykendall"
+      }
+     ],
+     "site": "https://targetedwebresults.com/",
+     "x": "_MikeKuykendall"
+    },
+    {
+     "repo": "yamadashy/repomix",
+     "url": "https://github.com/yamadashy/repomix",
+     "owner": "yamadashy",
+     "solo": true,
+     "stars": 27263,
+     "lang": "TypeScript",
+     "desc": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/yamadashy"
+      }
+     ],
+     "site": "https://repomix.com",
+     "x": "yamadashy"
+    },
+    {
+     "repo": "TheR1D/shell_gpt",
+     "url": "https://github.com/TheR1D/shell_gpt",
+     "owner": "TheR1D",
+     "solo": true,
+     "stars": 12186,
+     "lang": "Python",
+     "desc": "A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks faster and more efficiently.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/TheR1D"
+      }
+     ],
+     "site": "sadykov.dev",
+     "x": "ther1d"
+    },
+    {
+     "repo": "lyogavin/airllm",
+     "url": "https://github.com/lyogavin/airllm",
+     "owner": "lyogavin",
+     "solo": true,
+     "stars": 23823,
+     "lang": "Jupyter Notebook",
+     "desc": "AirLLM 70B inference with single 4GB GPU",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/lyogavin"
+      },
+      {
+       "platform": "buy_me_a_coffee",
+       "url": "https://buymeacoffee.com/lyogavinq"
+      }
+     ],
+     "site": "http://www.linkedin.com/pub/gavin-li/17/541/643",
+     "x": ""
+    },
+    {
+     "repo": "langroid/langroid",
+     "url": "https://github.com/langroid/langroid",
+     "owner": "langroid",
+     "solo": false,
+     "stars": 4079,
+     "lang": "Python",
+     "desc": "Harness LLMs with Multi-Agent Programming",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/langroid"
+      }
+     ],
+     "site": "https://langroid.github.io/langroid/",
+     "x": ""
+    },
+    {
+     "repo": "AstrBotDevs/AstrBot",
+     "url": "https://github.com/AstrBotDevs/AstrBot",
+     "owner": "AstrBotDevs",
+     "solo": false,
+     "stars": 37072,
+     "lang": "Python",
+     "desc": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+     "funding": [
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/astrbot"
+      },
+      {
+       "platform": "custom",
+       "url": "https://afdian.com/a/astrbot_team"
+      }
+     ],
+     "site": "https://astrbot.app",
+     "x": ""
+    },
+    {
+     "repo": "langchain4j/langchain4j",
+     "url": "https://github.com/langchain4j/langchain4j",
+     "owner": "langchain4j",
+     "solo": false,
+     "stars": 12647,
+     "lang": "Java",
+     "desc": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
+     "funding": [
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/langchain4j"
+      }
+     ],
+     "site": "https://docs.langchain4j.dev",
+     "x": ""
+    },
+    {
+     "repo": "nguyenphutrong/quotio",
+     "url": "https://github.com/nguyenphutrong/quotio",
+     "owner": "nguyenphutrong",
+     "solo": true,
+     "stars": 4580,
+     "lang": "Swift",
+     "desc": "Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qwen, and Antigravity subscriptions – with real-time quota tracking and smart auto-failover for AI coding tools like Claude Code, OpenCode, and Droid.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/nguyenphutrong"
+      },
+      {
+       "platform": "ko_fi",
+       "url": "https://ko-fi.com/nguyenphutrong"
+      }
+     ],
+     "site": "https://www.linkedin.com/in/trong-nguyen/",
+     "x": ""
+    },
+    {
+     "repo": "mcp-router/mcp-router",
+     "url": "https://github.com/mcp-router/mcp-router",
+     "owner": "mcp-router",
+     "solo": false,
+     "stars": 2094,
+     "lang": "TypeScript",
+     "desc": "A Unified MCP Server Management App (MCP Manager).",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/fjm2u"
+      }
+     ],
+     "site": "https://mcp-router.net",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "name": "Agent frameworks & runtimes",
+   "blurb": "Orchestrate multi-step LLM calls — every run is inference the maintainer often foots during dev and CI.",
+   "entries": [
+    {
+     "repo": "eugeniughelbur/obsidian-second-brain",
+     "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
+     "owner": "eugeniughelbur",
+     "solo": true,
+     "stars": 3435,
+     "lang": "Python",
+     "desc": "Cross-CLI skill for Obsidian: turn your vault into a living AI-first second brain across Claude Code, Codex, Gemini, OpenCode, Antigravity, Hermes, and Pi. 45 commands - self-rewriting notes, hybrid semantic search, key-less web research, /obsidian-architect codebase docs, and scheduled agents that maintain the vault while you sleep.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/eugeniughelbur"
+      }
+     ],
+     "site": "theaioperator.io",
+     "x": "eugeniu_ghelbur"
+    },
+    {
+     "repo": "kyegomez/swarms",
+     "url": "https://github.com/kyegomez/swarms",
+     "owner": "kyegomez",
+     "solo": true,
+     "stars": 6965,
+     "lang": "Python",
+     "desc": "The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/kyegomez"
+      }
+     ],
+     "site": "https://github.com/kyegomez/swarms",
+     "x": "KyeGomezB"
+    },
+    {
+     "repo": "Fosowl/agenticSeek",
+     "url": "https://github.com/Fosowl/agenticSeek",
+     "owner": "Fosowl",
+     "solo": true,
+     "stars": 26648,
+     "lang": "Python",
+     "desc": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. Also checkout AgenticSeek successor 3Toks! https://github.com/Fosowl/3toks",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/Fosowl"
+      }
+     ],
+     "site": "http://agenticseek.tech",
+     "x": "Martin993886460"
+    },
+    {
+     "repo": "rohitg00/agentmemory",
+     "url": "https://github.com/rohitg00/agentmemory",
+     "owner": "rohitg00",
+     "solo": true,
+     "stars": 25433,
+     "lang": "TypeScript",
+     "desc": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/rohitg00"
+      }
+     ],
+     "site": "https://agent-memory.dev",
+     "x": "ghumare64"
+    },
+    {
+     "repo": "VoltAgent/voltagent",
+     "url": "https://github.com/VoltAgent/voltagent",
+     "owner": "VoltAgent",
+     "solo": false,
+     "stars": 10107,
+     "lang": "TypeScript",
+     "desc": "AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/VoltAgent"
+      }
+     ],
+     "site": "https://voltagent.dev",
+     "x": ""
+    },
+    {
+     "repo": "PurpleAILAB/Decepticon",
+     "url": "https://github.com/PurpleAILAB/Decepticon",
+     "owner": "PurpleAILAB",
+     "solo": false,
+     "stars": 4863,
+     "lang": "Python",
+     "desc": "Autonomous Hacking Agent for Red Team",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/PurpleCHOIms"
+      }
+     ],
+     "site": "https://decepticon.red",
+     "x": ""
+    },
+    {
+     "repo": "openlit/openlit",
+     "url": "https://github.com/openlit/openlit",
+     "owner": "openlit",
+     "solo": false,
+     "stars": 2627,
+     "lang": "TypeScript",
+     "desc": "Open source platform for AI Engineering: OpenTelemetry-native LLM Observability, GPU Monitoring, Guardrails, Evaluations, Prompt Management, Vault, Playground. 🚀💻 Integrates with 50+ LLM Providers, VectorDBs, Agent Frameworks and GPUs.",
+     "funding": [
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/openlit"
+      }
+     ],
+     "site": "https://openlit.io",
+     "x": ""
+    },
+    {
+     "repo": "2FastLabs/agent-squad",
+     "url": "https://github.com/2FastLabs/agent-squad",
+     "owner": "2FastLabs",
+     "solo": false,
+     "stars": 7708,
+     "lang": "Swift",
+     "desc": "Flexible and powerful framework for managing multiple AI agents and handling complex conversations",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/2FastLabs"
+      }
+     ],
+     "site": "https://2fastlabs.github.io/agent-squad/",
+     "x": ""
+    },
+    {
+     "repo": "Nano-Collective/nanocoder",
+     "url": "https://github.com/Nano-Collective/nanocoder",
+     "owner": "Nano-Collective",
+     "solo": false,
+     "stars": 2222,
+     "lang": "TypeScript",
+     "desc": "An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.",
+     "funding": [
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/nano-collective"
+      },
+      {
+       "platform": "custom",
+       "url": "https://nanocollective.org/sponsor"
+      }
+     ],
+     "site": "https://nanocollective.org",
+     "x": ""
+    },
+    {
+     "repo": "neuron-core/neuron-ai",
+     "url": "https://github.com/neuron-core/neuron-ai",
+     "owner": "neuron-core",
+     "solo": false,
+     "stars": 2020,
+     "lang": "PHP",
+     "desc": "The Agentic Framework of the PHP ecosystem to build production-ready AI driven applications. Connect components (LLMs, Tools, vector DBs, memory) to agents that interact with your data and UI.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/neuron-core"
+      }
+     ],
+     "site": "https://neuron-ai.dev",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "name": "Coding agents & dev tools",
+   "blurb": "AI that writes, reviews, or drives your code — heavy per-invocation model spend.",
+   "entries": [
+    {
+     "repo": "matt1398/claude-devtools",
+     "url": "https://github.com/matt1398/claude-devtools",
+     "owner": "matt1398",
+     "solo": true,
+     "stars": 3737,
+     "lang": "TypeScript",
+     "desc": "The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in a visual UI. Free, open source.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/matt1398"
+      }
+     ],
+     "site": "https://mattkim.dev",
+     "x": ""
+    },
+    {
+     "repo": "diegosouzapw/OmniRoute",
+     "url": "https://github.com/diegosouzapw/OmniRoute",
+     "owner": "diegosouzapw",
+     "solo": true,
+     "stars": 21754,
+     "lang": "TypeScript",
+     "desc": "Never stop coding. Free MIT AI gateway: one endpoint, 268+ providers (50+ free), 500+ models — Claude, GPT, Gemini, Kimi K3, GLM, DeepSeek. Works with Claude Code, Codex, Cursor, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, multimodal, Desktop/PWA. Built by 500+ contributors.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/diegosouzapw"
+      }
+     ],
+     "site": "www.cdwasolutions.com.br",
+     "x": ""
+    },
+    {
+     "repo": "sirmalloc/ccstatusline",
+     "url": "https://github.com/sirmalloc/ccstatusline",
+     "owner": "sirmalloc",
+     "solo": true,
+     "stars": 11863,
+     "lang": "TypeScript",
+     "desc": "🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
+     "funding": [
+      {
+       "platform": "buy_me_a_coffee",
+       "url": "https://buymeacoffee.com/sirmalloc"
+      }
+     ],
+     "site": "",
+     "x": ""
+    },
+    {
+     "repo": "mufeedvh/code2prompt",
+     "url": "https://github.com/mufeedvh/code2prompt",
+     "owner": "mufeedvh",
+     "solo": true,
+     "stars": 7488,
+     "lang": "Rust",
+     "desc": "A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.",
+     "funding": [],
+     "site": "mufeedvh.com",
+     "x": "mufeedvh"
+    },
+    {
+     "repo": "1186258278/OpenClawChineseTranslation",
+     "url": "https://github.com/1186258278/OpenClawChineseTranslation",
+     "owner": "1186258278",
+     "solo": true,
+     "stars": 3803,
+     "lang": "JavaScript",
+     "desc": "🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 | Claude/ChatGPT LLM 接入 | WhatsApp/Telegram/Discord 多平台 | 每小时自动同步 | CLI + Dashboard 全中文 | 全流程搭建教程，以及排错指南！",
+     "funding": [],
+     "site": "https://qt.cool",
+     "x": ""
+    },
+    {
+     "repo": "jgravelle/jcodemunch-mcp",
+     "url": "https://github.com/jgravelle/jcodemunch-mcp",
+     "owner": "jgravelle",
+     "solo": true,
+     "stars": 2043,
+     "lang": "Python",
+     "desc": "Cut AI token costs 95%+ on code exploration. The leading MCP server for precise, symbol-level GitHub code retrieval via tree-sitter AST. Works with Claude Code, Cursor & any MCP client. 313B+ tokens saved.",
+     "funding": [],
+     "site": "https://j.gravelle.us",
+     "x": ""
+    },
+    {
+     "repo": "decolua/9router",
+     "url": "https://github.com/decolua/9router",
+     "owner": "decolua",
+     "solo": true,
+     "stars": 22849,
+     "lang": "JavaScript",
+     "desc": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
+     "funding": [],
+     "site": "https://9router.com",
+     "x": ""
+    },
+    {
+     "repo": "Helicone/helicone",
+     "url": "https://github.com/Helicone/helicone",
+     "owner": "Helicone",
+     "solo": false,
+     "stars": 5972,
+     "lang": "TypeScript",
+     "desc": "🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓",
+     "funding": [],
+     "site": "https://www.helicone.ai/",
+     "x": ""
+    },
+    {
+     "repo": "assistant-ui/assistant-ui",
+     "url": "https://github.com/assistant-ui/assistant-ui",
+     "owner": "assistant-ui",
+     "solo": false,
+     "stars": 11180,
+     "lang": "TypeScript",
+     "desc": "Typescript/React Library for AI Chat💬🚀",
+     "funding": [],
+     "site": "https://assistant-ui.com",
+     "x": ""
+    },
+    {
+     "repo": "CoplayDev/unity-mcp",
+     "url": "https://github.com/CoplayDev/unity-mcp",
+     "owner": "CoplayDev",
+     "solo": false,
+     "stars": 12695,
+     "lang": "C#",
+     "desc": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
+     "funding": [],
+     "site": "https://coplay.dev",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "name": "RAG, memory & retrieval",
+   "blurb": "Embed, store, and retrieve for LLMs — embedding and query calls add up.",
+   "entries": [
+    {
+     "repo": "rag-web-ui/rag-web-ui",
+     "url": "https://github.com/rag-web-ui/rag-web-ui",
+     "owner": "rag-web-ui",
+     "solo": false,
+     "stars": 3070,
+     "lang": "TypeScript",
+     "desc": "RAG Web UI is an intelligent dialogue system based on RAG (Retrieval-Augmented Generation) technology.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/JohannLai"
+      }
+     ],
+     "site": "",
+     "x": ""
+    },
+    {
+     "repo": "ScrapeGraphAI/Scrapegraph-ai",
+     "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
+     "owner": "ScrapeGraphAI",
+     "solo": false,
+     "stars": 28513,
+     "lang": "Python",
+     "desc": "Python scraper based on AI",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/ScrapeGraphAI"
+      },
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/scrapegraphai"
+      }
+     ],
+     "site": "https://scrapegraphai.com/",
+     "x": ""
+    },
+    {
+     "repo": "ConardLi/easy-dataset",
+     "url": "https://github.com/ConardLi/easy-dataset",
+     "owner": "ConardLi",
+     "solo": true,
+     "stars": 14673,
+     "lang": "JavaScript",
+     "desc": "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval",
+     "funding": [],
+     "site": "https://mmh1.top/",
+     "x": "GardenConardLi"
+    },
+    {
+     "repo": "RyanCodrai/turbovec",
+     "url": "https://github.com/RyanCodrai/turbovec",
+     "owner": "RyanCodrai",
+     "solo": true,
+     "stars": 13648,
+     "lang": "Python",
+     "desc": "A vector index built on TurboQuant, written in Rust with Python bindings",
+     "funding": [],
+     "site": "https://pypi.org/project/turbovec/",
+     "x": ""
+    },
+    {
+     "repo": "datawhalechina/all-in-rag",
+     "url": "https://github.com/datawhalechina/all-in-rag",
+     "owner": "datawhalechina",
+     "solo": false,
+     "stars": 9662,
+     "lang": "Python",
+     "desc": "🔍大模型应用开发实战一：RAG 技术全栈指南，在线阅读地址：https://datawhalechina.github.io/all-in-rag/",
+     "funding": [],
+     "site": "https://datawhale.cn",
+     "x": ""
+    },
+    {
+     "repo": "neo4j-labs/llm-graph-builder",
+     "url": "https://github.com/neo4j-labs/llm-graph-builder",
+     "owner": "neo4j-labs",
+     "solo": false,
+     "stars": 4952,
+     "lang": "Jupyter Notebook",
+     "desc": "Neo4j graph construction from unstructured data using LLMs",
+     "funding": [],
+     "site": "https://neo4j.com/labs",
+     "x": ""
+    },
+    {
+     "repo": "agentset-ai/agentset",
+     "url": "https://github.com/agentset-ai/agentset",
+     "owner": "agentset-ai",
+     "solo": false,
+     "stars": 2033,
+     "lang": "TypeScript",
+     "desc": "The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more.",
+     "funding": [],
+     "site": "https://agentset.ai",
+     "x": ""
+    },
+    {
+     "repo": "aws-samples/aws-genai-llm-chatbot",
+     "url": "https://github.com/aws-samples/aws-genai-llm-chatbot",
+     "owner": "aws-samples",
+     "solo": false,
+     "stars": 1401,
+     "lang": "TypeScript",
+     "desc": "A modular and comprehensive solution to deploy a Multi-LLM and Multi-RAG powered chatbot (Amazon Bedrock, Anthropic, HuggingFace, OpenAI, Meta, AI21, Cohere, Mistral) using AWS CDK on AWS",
+     "funding": [],
+     "site": "https://amazon.com/aws",
+     "x": ""
+    },
+    {
+     "repo": "cactus-compute/cactus",
+     "url": "https://github.com/cactus-compute/cactus",
+     "owner": "cactus-compute",
+     "solo": false,
+     "stars": 5522,
+     "lang": "C++",
+     "desc": "Tiny AI for tiny devices",
+     "funding": [],
+     "site": "https://cactuscompute.com",
+     "x": ""
+    },
+    {
+     "repo": "SakanaAI/doc-to-lora",
+     "url": "https://github.com/SakanaAI/doc-to-lora",
+     "owner": "SakanaAI",
+     "solo": false,
+     "stars": 781,
+     "lang": "Python",
+     "desc": "Hypernetworks that update LLMs to remember factual information",
+     "funding": [],
+     "site": "https://sakana.ai/",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "name": "Chat & assistants",
+   "blurb": "Conversational UIs and assistants — user-facing inference at scale.",
+   "entries": [
+    {
+     "repo": "OvidijusParsiunas/deep-chat",
+     "url": "https://github.com/OvidijusParsiunas/deep-chat",
+     "owner": "OvidijusParsiunas",
+     "solo": true,
+     "stars": 3674,
+     "lang": "TypeScript",
+     "desc": "Fully customizable AI chatbot component for your website",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/OvidijusParsiunas"
+      },
+      {
+       "platform": "polar",
+       "url": "https://polar.sh/OvidijusParsiunas"
+      }
+     ],
+     "site": "https://deepchat.dev",
+     "x": "OviSource"
+    },
+    {
+     "repo": "leon-ai/leon",
+     "url": "https://github.com/leon-ai/leon",
+     "owner": "leon-ai",
+     "solo": false,
+     "stars": 17368,
+     "lang": "TypeScript",
+     "desc": "🧠 Leon is your open-source personal assistant.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/louistiti"
+      }
+     ],
+     "site": "https://getleon.ai",
+     "x": ""
+    },
+    {
+     "repo": "baptisteArno/typebot.io",
+     "url": "https://github.com/baptisteArno/typebot.io",
+     "owner": "baptisteArno",
+     "solo": true,
+     "stars": 10172,
+     "lang": "TypeScript",
+     "desc": "💬 Typebot is a powerful chatbot builder that you can self-host.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/baptisteArno"
+      }
+     ],
+     "site": "https://typebot.io",
+     "x": "baptisteArno"
+    },
+    {
+     "repo": "BlinkDL/ChatRWKV",
+     "url": "https://github.com/BlinkDL/ChatRWKV",
+     "owner": "BlinkDL",
+     "solo": true,
+     "stars": 9496,
+     "lang": "Python",
+     "desc": "ChatRWKV is like ChatGPT but powered by RWKV (100% RNN) language model, and open source.",
+     "funding": [
+      {
+       "platform": "ko_fi",
+       "url": "https://ko-fi.com/rwkv_lm"
+      }
+     ],
+     "site": "https://rwkv.com/",
+     "x": "BlinkDL_AI"
+    },
+    {
+     "repo": "vynect/venom",
+     "url": "https://github.com/vynect/venom",
+     "owner": "vynect",
+     "solo": true,
+     "stars": 6562,
+     "lang": "TypeScript",
+     "desc": "Venom is a high-performance system developed with JavaScript to create a bot for WhatsApp, support for creating any interaction, such as customer service, media sending, sentence recognition based on artificial intelligence and all types of design architecture for WhatsApp.",
+     "funding": [
+      {
+       "platform": "ko_fi",
+       "url": "https://ko-fi.com/orkestral"
+      },
+      {
+       "platform": "issuehunt",
+       "url": "https://issuehunt.io/r/orkestral/venom"
+      },
+      {
+       "platform": "custom",
+       "url": "https://www.paypal.com/donate?hosted_button_id=62BBB32FGRB2A"
+      },
+      {
+       "platform": "custom",
+       "url": "https://mpago.la/2rHzU1b"
+      }
+     ],
+     "site": "https://vynect.com",
+     "x": ""
+    },
+    {
+     "repo": "nonebot/nonebot2",
+     "url": "https://github.com/nonebot/nonebot2",
+     "owner": "nonebot",
+     "solo": false,
+     "stars": 7625,
+     "lang": "Python",
+     "desc": "跨平台 Python 异步聊天机器人框架 / Asynchronous multi-platform chatbot framework written in Python",
+     "funding": [
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/nonebot"
+      },
+      {
+       "platform": "custom",
+       "url": "https://afdian.com/@nonebot"
+      }
+     ],
+     "site": "https://nonebot.dev",
+     "x": ""
+    },
+    {
+     "repo": "HuLaSpark/HuLa",
+     "url": "https://github.com/HuLaSpark/HuLa",
+     "owner": "HuLaSpark",
+     "solo": false,
+     "stars": 7450,
+     "lang": "Vue",
+     "desc": "🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）",
+     "funding": [
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/HuLaSpark"
+      },
+      {
+       "platform": "custom",
+       "url": "https://opencollective.com/hulaspark"
+      }
+     ],
+     "site": "https://hulaspark.com",
+     "x": ""
+    },
+    {
+     "repo": "Cog-Creators/Red-DiscordBot",
+     "url": "https://github.com/Cog-Creators/Red-DiscordBot",
+     "owner": "Cog-Creators",
+     "solo": false,
+     "stars": 5637,
+     "lang": "Python",
+     "desc": "A multi-function Discord bot",
+     "funding": [
+      {
+       "platform": "patreon",
+       "url": "https://patreon.com/Red_Devs"
+      }
+     ],
+     "site": "https://cogboard.discord.red",
+     "x": ""
+    },
+    {
+     "repo": "TelegramBots/Telegram.Bot",
+     "url": "https://github.com/TelegramBots/Telegram.Bot",
+     "owner": "TelegramBots",
+     "solo": false,
+     "stars": 3641,
+     "lang": "C#",
+     "desc": ".NET Client for Telegram Bot API",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/wiz0u"
+      },
+      {
+       "platform": "custom",
+       "url": "https://www.patreon.com/wizou"
+      },
+      {
+       "platform": "custom",
+       "url": "https://www.buymeacoffee.com/wizou"
+      },
+      {
+       "platform": "custom",
+       "url": "http://t.me/WTelegramBot?start=donate"
+      }
+     ],
+     "site": "https://telegrambots.github.io/book",
+     "x": ""
+    },
+    {
+     "repo": "father-bot/chatgpt_telegram_bot",
+     "url": "https://github.com/father-bot/chatgpt_telegram_bot",
+     "owner": "father-bot",
+     "solo": true,
+     "stars": 5514,
+     "lang": "Python",
+     "desc": "💬 Telegram bot with ChatGPT & Claude Python-based, using OpenAI's API.",
+     "funding": [],
+     "site": "https://father.bot",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "name": "Eval, observability & LLMOps",
+   "blurb": "Test, trace, and monitor model behaviour — evals are themselves inference runs.",
+   "entries": [
+    {
+     "repo": "traceloop/openllmetry",
+     "url": "https://github.com/traceloop/openllmetry",
+     "owner": "traceloop",
+     "solo": false,
+     "stars": 7313,
+     "lang": "Python",
+     "desc": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
+     "funding": [],
+     "site": "traceloop.com",
+     "x": ""
+    },
+    {
+     "repo": "Kiln-AI/Kiln",
+     "url": "https://github.com/Kiln-AI/Kiln",
+     "owner": "Kiln-AI",
+     "solo": false,
+     "stars": 4967,
+     "lang": "Python",
+     "desc": "Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more.",
+     "funding": [],
+     "site": "https://kiln.tech",
+     "x": ""
+    },
+    {
+     "repo": "bionic-gpt/bionic-gpt",
+     "url": "https://github.com/bionic-gpt/bionic-gpt",
+     "owner": "bionic-gpt",
+     "solo": false,
+     "stars": 2336,
+     "lang": "Rust",
+     "desc": "Bionic is an on-premise replacement for ChatGPT, offering the advantages of Generative AI while maintaining strict data confidentiality",
+     "funding": [],
+     "site": "https://bionic-gpt.com",
+     "x": ""
+    },
+    {
+     "repo": "langfuse/langfuse",
+     "url": "https://github.com/langfuse/langfuse",
+     "owner": "langfuse",
+     "solo": false,
+     "stars": 31516,
+     "lang": "TypeScript",
+     "desc": "🪢 Open source AI engineering platform: LLM evals, observability, metrics, prompt management, playground, datasets. Integrates with OpenTelemetry, LangChain, OpenAI SDK, LiteLLM, and more. 🍊YC W23",
+     "funding": [],
+     "site": "https://langfuse.com",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "name": "Everything else that runs on models",
+   "blurb": "Useful open-source tools built on top of AI inference.",
+   "entries": [
+    {
+     "repo": "simonw/llm",
+     "url": "https://github.com/simonw/llm",
+     "owner": "simonw",
+     "solo": true,
+     "stars": 12223,
+     "lang": "Python",
+     "desc": "Access large language models from the command-line",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/simonw"
+      }
+     ],
+     "site": "https://simonwillison.net/",
+     "x": "simonw"
+    },
+    {
+     "repo": "0xNyk/council-of-high-intelligence",
+     "url": "https://github.com/0xNyk/council-of-high-intelligence",
+     "owner": "0xNyk",
+     "solo": true,
+     "stars": 3677,
+     "lang": "Shell",
+     "desc": "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/0xNyk"
+      },
+      {
+       "platform": "buy_me_a_coffee",
+       "url": "https://buymeacoffee.com/nykdotdev"
+      },
+      {
+       "platform": "custom",
+       "url": "https://solscan.io/account/2k1oq9U99mwy4gm8P2hXPJoZusoXQCpFs35EEf5Ve73y"
+      }
+     ],
+     "site": "https://nyk.dev",
+     "x": "nykdotdev"
+    },
+    {
+     "repo": "MadsLorentzen/ai-job-search",
+     "url": "https://github.com/MadsLorentzen/ai-job-search",
+     "owner": "MadsLorentzen",
+     "solo": true,
+     "stars": 24404,
+     "lang": "TypeScript",
+     "desc": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+     "funding": [
+      {
+       "platform": "ko_fi",
+       "url": "https://ko-fi.com/madslorentzen"
+      }
+     ],
+     "site": "",
+     "x": ""
+    },
+    {
+     "repo": "AsyncFuncAI/deepwiki-open",
+     "url": "https://github.com/AsyncFuncAI/deepwiki-open",
+     "owner": "AsyncFuncAI",
+     "solo": false,
+     "stars": 17382,
+     "lang": "Python",
+     "desc": "Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/AsyncFuncAI"
+      }
+     ],
+     "site": "https://asyncfunc.ai",
+     "x": ""
+    },
+    {
+     "repo": "567-labs/instructor",
+     "url": "https://github.com/567-labs/instructor",
+     "owner": "567-labs",
+     "solo": false,
+     "stars": 13585,
+     "lang": "Python",
+     "desc": "structured outputs for llms",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/jxnl"
+      }
+     ],
+     "site": "https://python.useinstructor.com/",
+     "x": ""
+    },
+    {
+     "repo": "lightningpixel/modly",
+     "url": "https://github.com/lightningpixel/modly",
+     "owner": "lightningpixel",
+     "solo": true,
+     "stars": 4333,
+     "lang": "TypeScript",
+     "desc": "Desktop app to generate 3D models from images using local AI — runs entirely on your GPU",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/lightningpixel"
+      }
+     ],
+     "site": "https://modly3d.app",
+     "x": "lightningpiixel"
+    },
+    {
+     "repo": "GetBindu/Bindu",
+     "url": "https://github.com/GetBindu/Bindu",
+     "owner": "GetBindu",
+     "solo": false,
+     "stars": 7840,
+     "lang": "Python",
+     "desc": "Bindu: The identity, communication, and payments layer for AI agents.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/GetBindu"
+      },
+      {
+       "platform": "open_collective",
+       "url": "https://opencollective.com/getbindu"
+      }
+     ],
+     "site": "https://getbindu.com",
+     "x": ""
+    },
+    {
+     "repo": "DayuanJiang/next-ai-draw-io",
+     "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+     "owner": "DayuanJiang",
+     "solo": true,
+     "stars": 33699,
+     "lang": "TypeScript",
+     "desc": "A next.js web application that integrates AI capabilities with draw.io diagrams. This app allows you to create, modify, and enhance diagrams through natural language commands and AI-assisted visualization.",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/DayuanJiang"
+      }
+     ],
+     "site": "www.jiang.jp",
+     "x": ""
+    },
+    {
+     "repo": "dolthub/dolt",
+     "url": "https://github.com/dolthub/dolt",
+     "owner": "dolthub",
+     "solo": false,
+     "stars": 23911,
+     "lang": "Go",
+     "desc": "Dolt – Git for Data",
+     "funding": [
+      {
+       "platform": "github",
+       "url": "https://github.com/dolthub"
+      }
+     ],
+     "site": "www.dolthub.com",
+     "x": ""
+    },
+    {
+     "repo": "AI4Finance-Foundation/FinGPT",
+     "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+     "owner": "AI4Finance-Foundation",
+     "solo": false,
+     "stars": 20921,
+     "lang": "Jupyter Notebook",
+     "desc": "FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.",
+     "funding": [
+      {
+       "platform": "custom",
+       "url": "paypal.me/Hongyang"
+      }
+     ],
+     "site": "ai4finance.org",
+     "x": ""
+    }
+   ]
+  }
+ ]
+}
